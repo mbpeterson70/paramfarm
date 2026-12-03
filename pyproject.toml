@@ -11,6 +11,11 @@ requires-python = ">=3.10"
 dependencies = ["pyyaml"]
 authors = [{name = "Mason Peterson", email = "mbpeterson70@gmail.com"}]
 license = "MIT"
+license-files = ["LICENSE"]
+
+[project.urls]
+Homepage = "https://github.com/mbpeterson70/paramspy"
+Issues = "https://github.com/mbpeterson70/paramspy/issues"
 
 [dependency-groups]
 dev = ["pytest", "ruff", "numpy"]
