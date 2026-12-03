@@ -11,7 +11,7 @@ import typing
 from pathlib import PurePath
 from typing import Any
 
-from paramspy.errors import ParamsError
+from paramfarm.errors import ParamsError
 
 _UNION_TYPES = (typing.Union, types.UnionType)
 

@@ -7,7 +7,7 @@ from typing import Any
 
 import yaml
 
-from paramspy.errors import ParamsError
+from paramfarm.errors import ParamsError
 
 
 class _StrictLoader(yaml.SafeLoader):

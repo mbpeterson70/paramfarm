@@ -6,11 +6,11 @@ from typing import Any, ClassVar
 
 import yaml
 
-from paramspy.conversion import build_dataclass, to_plain
-from paramspy.errors import ParamsError
-from paramspy.sources import merge_sources, override_sections
+from paramfarm.conversion import build_dataclass, to_plain
+from paramfarm.errors import ParamsError
+from paramfarm.sources import merge_sources, override_sections
 
-log = logging.getLogger("paramspy")
+log = logging.getLogger("paramfarm")
 
 Files = str | os.PathLike | Iterable[str | os.PathLike]
 

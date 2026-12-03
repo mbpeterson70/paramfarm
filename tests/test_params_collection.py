@@ -5,7 +5,7 @@ from typing import ClassVar
 
 import pytest
 
-from paramspy import ParamsBase, ParamsCollection, ParamsError, add_params_arguments, load_from_args
+from paramfarm import ParamsBase, ParamsCollection, ParamsError, add_params_arguments, load_from_args
 
 
 @dataclass
@@ -117,7 +117,7 @@ def test_section_no_member_reads_is_an_error_that_suggests_the_closest(tmp_path)
 
 
 def test_allow_extras_ignores_unread_sections_with_a_warning(tmp_path, caplog):
-    with caplog.at_level(logging.WARNING, logger="paramspy"):
+    with caplog.at_level(logging.WARNING, logger="paramfarm"):
         p = Pipeline.load(write(tmp_path, "vpr:\n  top_k: 2\nlabeler:\n  a: 1\n"), allow_extras=True)
     assert p.front_end.vpr.top_k == 2
     assert "ignoring params section(s) 'labeler'" in caplog.text

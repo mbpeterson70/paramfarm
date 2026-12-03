@@ -7,7 +7,7 @@ from typing import ClassVar, Dict, List, Literal, Optional, Tuple
 import numpy as np
 import pytest
 
-from paramspy import ParamsBase, ParamsError
+from paramfarm import ParamsBase, ParamsError
 
 
 class Mode(enum.Enum):
@@ -48,7 +48,7 @@ def write(tmp_path, text, name="p.yaml"):
 
 
 def test_missing_section_gives_defaults_and_is_logged(tmp_path, caplog):
-    with caplog.at_level(logging.INFO, logger="paramspy"):
+    with caplog.at_level(logging.INFO, logger="paramfarm"):
         p = Demo.load(write(tmp_path, "other:\n  a: 1\n"))
     assert p == Demo.from_dict({})
     assert "'demo' not given" in caplog.text

@@ -1,6 +1,6 @@
 import argparse
 
-from paramspy.params_collection import ParamsCollection
+from paramfarm.params_collection import ParamsCollection
 
 
 def add_params_arguments(parser: argparse.ArgumentParser, allow_extras_flag: bool = True) -> None:

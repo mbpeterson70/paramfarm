@@ -1,4 +1,4 @@
-# paramspy
+# paramfarm
 
 Python package for loading overridable YAML params into strictly type-checked dataclasses.
 
@@ -8,7 +8,7 @@ Python package for loading overridable YAML params into strictly type-checked da
 from dataclasses import dataclass, field
 from typing import ClassVar
 
-from paramspy import ParamsBase, ParamsCollection
+from paramfarm import ParamsBase, ParamsCollection
 
 
 @dataclass
@@ -74,7 +74,7 @@ p.to_yaml("run/resolved_params.yaml")   # every value actually used, defaults in
 A typo fails at load time instead of silently using a default:
 
 ```
-paramspy.errors.ParamsError: drive: unknown key(s) 'wheel_distnace_m' (did you mean 'wheel_distance_m'?).
+paramfarm.errors.ParamsError: drive: unknown key(s) 'wheel_distnace_m' (did you mean 'wheel_distance_m'?).
 DriveParams fields: ['max_wheel_speed_rad_s', 'wheel_distance_m', 'wheel_radius_m']
 ```
 
@@ -83,7 +83,7 @@ From the command line:
 ```python
 import argparse
 
-from paramspy import add_params_arguments, load_from_args
+from paramfarm import add_params_arguments, load_from_args
 
 parser = argparse.ArgumentParser()
 add_params_arguments(parser)

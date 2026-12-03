@@ -8,11 +8,11 @@ from typing import Any
 
 import yaml
 
-from paramspy.errors import ParamsError
-from paramspy.params_base import Files, ParamsBase
-from paramspy.sources import merge_sources, override_sections
+from paramfarm.errors import ParamsError
+from paramfarm.params_base import Files, ParamsBase
+from paramfarm.sources import merge_sources, override_sections
 
-log = logging.getLogger("paramspy")
+log = logging.getLogger("paramfarm")
 
 
 class ParamsCollection:

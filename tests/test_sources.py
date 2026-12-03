@@ -2,7 +2,7 @@ import textwrap
 
 import pytest
 
-from paramspy import ParamsError, deep_merge, merge_sources, parse_override, read_yaml
+from paramfarm import ParamsError, deep_merge, merge_sources, parse_override, read_yaml
 
 
 def write(tmp_path, name, text):
